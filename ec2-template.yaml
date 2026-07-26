@@ -1,0 +1,10 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: My first aws ec2 template
+Resources:
+  MYEC2Instance:
+    Type: AWS::EC2::Instance
+    Properties:
+      ImageId: ami-09d88f7c4c272b0c5
+      InstanceType: t3.micro
+      KeyName: demo_vpc
+
